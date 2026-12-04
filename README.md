@@ -14,6 +14,9 @@ The project implements a Medallion Architecture (Bronze, Silver, and Gold) using
 - GitHub
 
 ## Project Architecture
+
+![Fleet & Delivery Architecture](documentation/Fleet%20%26%20Delivery%20Analytics%20Architecture.png)
+
 **Bronze Layer:** Ingested raw logistics data.
 
 **Silver Layer:** Cleaned, validated, and transformed the data.
@@ -65,6 +68,3 @@ Created and successfully executed a Databricks Job Workflow to run the Fleet & D
 - Built analytics-ready Gold tables.
 - Developed an interactive AI/BI Dashboard.
 - Created and executed a Databricks Workflow.
-
-## Author
-**Mahek Gadpelliwar**
