@@ -43,6 +43,8 @@ Four synthetic datasets were used:
 
 The project follows Medallion Architecture.
 
+![Fleet & Delivery Performance Architecture](Architecture_Diagram.png)
+
 #### Bronze Layer
 - Ingested raw CSV files.
 - Created Bronze tables.
